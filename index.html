@@ -435,6 +435,8 @@ header { padding-block: 56px 0; }
 .ctable .amt-left + .amt-list, .ctable .amt-note + .amt-list { margin-top: 8px; }
 .ctable .done-tag { color: var(--teal); }
 .ctable .pkg-unset { color: var(--muted); font-size: 16px; }
+.scope-note { margin-top: 24px; font-size: 16px; max-width: 72ch; }
+.scope-note b { font-weight: 700; }
 .ctable .amt-left + .amt-note { margin-top: 6px; }
 .atable { width: 100%; border-collapse: collapse; margin-top: 28px; border: 2px solid var(--ink); font-size: 16px; table-layout: fixed; }
 .atable th, .atable td { padding: 14px 18px; text-align: left; vertical-align: top; }
@@ -776,7 +778,7 @@ header { padding-block: 56px 0; }
   <div class="pair">
     <h2 id="left-h">What is still left heading into 2027.</h2>
     <div class="stack">
-      <p class="body" style="font-size:20px">Six websites are still in progress or waiting on the final step. For each one, here is where it stands today, how many phases are completed and how many are left, and what those remaining phases come to for that client's package.</p>
+      <p class="body" style="font-size:20px">Five websites are still in progress. For each one, here is where it stands today, how many phases are completed and how many are left, and what those remaining phases come to for that client's package.</p>
       <p class="body">Work already completed is not charged. The phase a site is in now is counted as still left, because it is not finished yet. Each amount left uses that client's own package and the phase amounts above.</p>
     </div>
   </div>
@@ -785,16 +787,16 @@ header { padding-block: 56px 0; }
     <thead><tr><th scope="col">Client</th><th scope="col">Where it is now</th><th scope="col">Phases completed and left</th><th scope="col">Amount left</th></tr></thead>
     <tbody>
       <tr>
-        <td class="pk"><span class="cname">Sara Adams, Wealth &amp; Worth</span><span class="ctier">Foundation, $10,000 to $15,000</span></td>
+        <td class="pk"><span class="cname">Sara Adams, Wealth &amp; Worth</span><span class="ctier">Essentials Site, $4,500 to $5,000</span></td>
         <td><span class="c-l">Where it is now</span><span class="now">Phase 5: Compliance, through final approval</span>Revisions to the site are in progress. The story video still needs to be added, checked for quality and put through compliance, and then added to the site. Compliance on the site is still to be completed. We expect two to four more editing revisions before the domain is connected.</td>
         <td><span class="c-l">Phases completed and left</span><div class="pips" role="img" aria-label="4 of 6 phases completed, 2 left"><span class="pip done"><i></i><b>1</b></span><span class="pip done"><i></i><b>2</b></span><span class="pip done"><i></i><b>3</b></span><span class="pip done"><i></i><b>4</b></span><span class="pip left"><i></i><b>5</b></span><span class="pip left"><i></i><b>6</b></span></div><span class="pleft"><b>4 of 6 phases completed, 2 left</b></span><span class="pleft"><span class="psub">Still left: Phases 5 and 6 (30%)</span></span></td>
-        <td><span class="c-l">Amount left</span><span class="amt-left">$3,000 to $4,500</span><span class="amt-note">Phases 5 and 6, 30% of the Foundation price.</span><span class="amt-note">The story video is billed on its own line and is not included in this amount.</span></td>
+        <td><span class="c-l">Amount left</span><span class="amt-left">$1,350 to $1,500</span><span class="amt-note">Phases 5 and 6, 30% of the Essentials Site price.</span><span class="amt-note">The story video is billed on its own line and is not included in this amount.</span></td>
       </tr>
       <tr>
         <td class="pk"><span class="cname">HCP Companies</span><span class="ctier">Custom + GA site, from $15,000</span></td>
-        <td><span class="c-l">Where it is now</span><span class="now">Phase 3: Design and build</span>The design is in progress. A work-in-progress preview was shared on 11 Dec. Not yet in client review.</td>
-        <td><span class="c-l">Phases completed and left</span><div class="pips" role="img" aria-label="2 of 6 phases completed, 4 left"><span class="pip done"><i></i><b>1</b></span><span class="pip done"><i></i><b>2</b></span><span class="pip left"><i></i><b>3</b></span><span class="pip left"><i></i><b>4</b></span><span class="pip left"><i></i><b>5</b></span><span class="pip left"><i></i><b>6</b></span></div><span class="pleft"><b>2 of 6 phases completed, 4 left</b></span><span class="pleft"><span class="psub">Still left: Phases 3 to 6 (75%)</span></span></td>
-        <td><span class="c-l">Amount left</span><span class="amt-left">From $11,250</span><span class="amt-note">Phases 3 to 6, 75% of the Custom + GA site price.</span></td>
+        <td><span class="c-l">Where it is now</span><span class="now">Phase 4: Client review and revisions</span>Phases 1 to 3 are completed, and the design and build are done. Next is client review and revisions with the client.</td>
+        <td><span class="c-l">Phases completed and left</span><div class="pips" role="img" aria-label="3 of 6 phases completed, 3 left"><span class="pip done"><i></i><b>1</b></span><span class="pip done"><i></i><b>2</b></span><span class="pip done"><i></i><b>3</b></span><span class="pip left"><i></i><b>4</b></span><span class="pip left"><i></i><b>5</b></span><span class="pip left"><i></i><b>6</b></span></div><span class="pleft"><b>3 of 6 phases completed, 3 left</b></span><span class="pleft"><span class="psub">Still left: Phases 4 to 6 (50%)</span></span></td>
+        <td><span class="c-l">Amount left</span><span class="amt-left">From $7,500</span><span class="amt-note">Phases 4 to 6, 50% of the Custom + GA site price.</span></td>
       </tr>
       <tr>
         <td class="pk"><span class="cname">CPP, Kendall Herndon</span><span class="ctier">Custom + GA site, from $15,000</span></td>
@@ -803,35 +805,29 @@ header { padding-block: 56px 0; }
         <td><span class="c-l">Amount left</span><span class="amt-left">From $7,500</span><span class="amt-note">Phases 4 to 6, 50% of the Custom + GA site price.</span></td>
       </tr>
       <tr>
-        <td class="pk"><span class="cname">Keystone</span><span class="ctier">Package not yet set</span></td>
+        <td class="pk"><span class="cname">Keystone</span><span class="ctier">Custom + GA site, from $15,000</span></td>
         <td><span class="c-l">Where it is now</span><span class="now">Phase 4: Client review and revisions</span>The first version went for review on 11 Dec. Waiting on written feedback from the client.</td>
         <td><span class="c-l">Phases completed and left</span><div class="pips" role="img" aria-label="3 of 6 phases completed, 3 left"><span class="pip done"><i></i><b>1</b></span><span class="pip done"><i></i><b>2</b></span><span class="pip done"><i></i><b>3</b></span><span class="pip left"><i></i><b>4</b></span><span class="pip left"><i></i><b>5</b></span><span class="pip left"><i></i><b>6</b></span></div><span class="pleft"><b>3 of 6 phases completed, 3 left</b></span><span class="pleft"><span class="psub">Still left: Phases 4 to 6 (50%)</span></span></td>
-        <td><span class="c-l">Amount left</span><span class="amt-left pkg-unset">Package not yet set</span><span class="amt-note">Phases 4 to 6, 50% of the website price. The amount is added once the package is set.</span></td>
+        <td><span class="c-l">Amount left</span><span class="amt-left">From $7,500</span><span class="amt-note">Phases 4 to 6, 50% of the Custom + GA site price.</span></td>
       </tr>
       <tr>
         <td class="pk"><span class="cname">Kinghart Private Wealth</span><span class="ctier">Foundation, $10,000 to $15,000</span></td>
-        <td><span class="c-l">Where it is now</span><span class="now">Phase 6: Launch and domain connect</span>Everything has been submitted to the advisor. We are waiting on the advisor, and the last step is connecting the domain.</td>
+        <td><span class="c-l">Where it is now</span><span class="now">Phase 6: Launch and domain connect</span>Everything has been submitted to the advisor, and we are waiting on the advisor. The last 10% covers making the final edits and connecting the domain.</td>
         <td><span class="c-l">Phases completed and left</span><div class="pips" role="img" aria-label="5 of 6 phases completed, 1 left"><span class="pip done"><i></i><b>1</b></span><span class="pip done"><i></i><b>2</b></span><span class="pip done"><i></i><b>3</b></span><span class="pip done"><i></i><b>4</b></span><span class="pip done"><i></i><b>5</b></span><span class="pip left"><i></i><b>6</b></span></div><span class="pleft"><b>5 of 6 phases completed, 1 left</b></span><span class="pleft"><span class="psub">Still left: Phase 6, the last 10%</span></span></td>
-        <td><span class="c-l">Amount left</span><span class="amt-left">$1,000 to $1,500</span><span class="amt-note">Phase 6, the last 10% of the Foundation price.</span></td>
-      </tr>
-      <tr>
-        <td class="pk"><span class="cname">LLP (LongView)</span><span class="ctier">Custom + GA site, from $15,000</span></td>
-        <td><span class="c-l">Where it is now</span><span class="now"><span class="done-tag">Completed</span></span>The website work is completed. We are waiting on the final 10%, which is connecting the domain.</td>
-        <td><span class="c-l">Phases completed and left</span><div class="pips" role="img" aria-label="5 of 6 phases completed, 1 left"><span class="pip done"><i></i><b>1</b></span><span class="pip done"><i></i><b>2</b></span><span class="pip done"><i></i><b>3</b></span><span class="pip done"><i></i><b>4</b></span><span class="pip done"><i></i><b>5</b></span><span class="pip left"><i></i><b>6</b></span></div><span class="pleft"><b>5 of 6 phases completed, 1 left</b></span><span class="pleft"><span class="psub">Still left: Phase 6, the final 10%</span></span></td>
-        <td><span class="c-l">Amount left</span><span class="amt-left done-tag">Completed</span><span class="amt-note">Waiting on the final 10% of the Custom + GA site price: from $1,500.</span><span class="amt-note">There is still money in the LLP (LongView) escrow that is being used for the website.</span></td>
+        <td><span class="c-l">Amount left</span><span class="amt-left">$1,000 to $1,500</span><span class="amt-note">Phase 6, the last 10% of the Foundation price. This covers making the final edits and connecting the domain.</span></td>
       </tr>
     </tbody>
     <tfoot>
       <tr>
         <td class="pk"><span class="cname">Total still left</span></td>
-        <td colspan="2"><span class="c-l">What the total covers</span>Sara Adams, HCP Companies, CPP, Kinghart Private Wealth and the final 10% on LLP (LongView), each on its own package. Keystone is added once its package is set.</td>
-        <td><span class="c-l">Amount left</span><span class="amt-left">$24,250 to $26,250</span><span class="amt-note">Higher if a Custom + GA site price is above $15,000. Not including Keystone.</span></td>
+        <td colspan="2"><span class="c-l">What the total covers</span>All five websites: Sara Adams, HCP Companies, CPP, Keystone and Kinghart Private Wealth, each on its own package.</td>
+        <td><span class="c-l">Amount left</span><span class="amt-left">$24,850 to $25,500</span><span class="amt-note">Higher if a Custom + GA site price is above $15,000.</span></td>
       </tr>
     </tfoot>
   </table>
   <div class="pterms">
     <p>Amounts are based on each client's own website package and the proposed phase shares.</p>
-    <p>Logo design, videography and story video are billed on their own lines and are not included in these amounts.</p>
+    <p class="callout scope-note"><b>Websites only.</b> This pricing covers the websites only. It does not include story videos, logo design, or similar extras, which are billed separately.</p>
   </div>
 </section>
 
