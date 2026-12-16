@@ -386,6 +386,13 @@ header { padding-block: 56px 0; }
 .cont-items li:last-child { border-bottom: 0; }
 .cont-items b { font-size: 19px; font-weight: 650; }
 .cont-items span { color: var(--slate); font-size: 16px; }
+.cont-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 20px; flex-wrap: wrap; }
+.cont-amt { font-size: 19px; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cont-extra { font-size: 15px !important; color: var(--ink) !important; margin-top: 4px; }
+.cont-right { display: grid; align-content: start; }
+.cont-total { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 20px; flex-wrap: wrap; padding: 18px 28px; border-top: 2px solid var(--ink); background: var(--soft); }
+.cont-total b { font-size: 19px; font-weight: 650; }
+.cont-total .cont-amt { font-size: 22px; }
 @media (max-width: 900px) { .ph-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 820px) {
   .halves, .cont { grid-template-columns: 1fr; }
@@ -768,14 +775,17 @@ header { padding-block: 56px 0; }
   <div class="cont">
     <div class="cont-price">
       <p class="colhead" style="color:var(--teal)">Monthly service</p>
-      <p class="big">Price to be confirmed</p>
+      <p class="big">$2,500 a month</p>
       <p>Social media management, podcast and newsletter, together each month.</p>
     </div>
+    <div class="cont-right">
     <ul class="cont-items">
-      <li><b>Social media management</b><span>Posts and short video clips written, designed and posted, with compliance prep on every post.</span></li>
-      <li><b>Podcast</b><span>Episodes recorded when it suits the advisor, then edited, published and supported with show notes.</span></li>
-      <li><b>Newsletter</b><span>A monthly email to the advisor's list that brings the podcast episodes and social content together, with a clear invitation to book a call.</span></li>
+      <li><div class="cont-row"><b>Social media management</b><span class="cont-amt">$1,500 a month</span></div><span>Posts and short video clips written, designed and posted, with compliance prep on every post.</span></li>
+      <li><div class="cont-row"><b>Podcast</b><span class="cont-amt">$500 a month</span></div><span>Episodes recorded when it suits the advisor, then edited, published and supported with show notes.</span><span class="cont-extra">Includes one episode edit a month. Each additional episode is $500.</span></li>
+      <li><div class="cont-row"><b>Newsletter</b><span class="cont-amt">$500 a month</span></div><span>A monthly email to the advisor's list that brings the podcast episodes and social content together, with a clear invitation to book a call.</span></li>
     </ul>
+    <div class="cont-total"><b>Total each month</b><span class="cont-amt">$2,500 a month</span></div>
+    </div>
   </div>
   <div class="pterms">
     <p>Monthly plans can pause for a small fee and pick back up without a new setup charge.</p>
